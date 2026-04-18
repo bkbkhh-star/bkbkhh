@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Antigravity - 운동선수를 위한 차세대 연속혈당모니터. 실시간 혈당 데이터를 통해 퍼포먼스를 극대화하세요." />
+  <title>Antigravity | 스포츠 연속혈당모니터</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 네비게이션 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">ANTIGRAVITY</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link">홈</a></li>
+        <li><a href="#features" class="nav-link">기능</a></li>
+        <li><a href="#product" class="nav-link">제품</a></li>
+        <li><a href="#specs" class="nav-link">스펙</a></li>
+        <li><a href="#gallery" class="nav-link">갤러리</a></li>
+      </ul>
+      <a href="#cta" class="nav-cta" id="nav-cta-btn">구매하기</a>
+      <button class="hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        NEW — SUN SERIES
+      </div>
+      <h1 class="hero-title">
+        한계를 넘는<br/>
+        <span class="gradient-text">혈당 인텔리전스</span>
+      </h1>
+      <p class="hero-subtitle">
+        실시간 연속혈당모니터링으로 당신의 퍼포먼스를 극대화하세요.<br/>
+        운동선수를 위해 설계된 가장 진보된 CGM 디바이스.
+      </p>
+      <div class="hero-actions">
+        <a href="#product" class="btn-primary" id="hero-explore-btn">
+          제품 탐색하기
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#features" class="btn-ghost" id="hero-features-btn">기능 알아보기</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">14일</span>
+          <span class="stat-label">연속 착용</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">IPX8</span>
+          <span class="stat-label">방수 등급</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">±9%</span>
+          <span class="stat-label">정확도</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-images-stack">
+        <div class="hero-img-primary" id="hero-img-primary">
+          <img src="use1.png" alt="자전거 선수 팔에 착용된 Antigravity CGM" loading="eager" />
+          <div class="hero-img-overlay"></div>
+          <div class="floating-data-card" id="data-card-1">
+            <div class="data-card-icon">📈</div>
+            <div class="data-card-content">
+              <span class="data-value">98 mg/dL</span>
+              <span class="data-label">현재 혈당</span>
+            </div>
+            <div class="data-trend up">↑ 최적</div>
+          </div>
+        </div>
+        <div class="hero-img-secondary" id="hero-img-secondary">
+          <img src="use2.png" alt="역도 선수 팔에 착용된 Antigravity CGM" loading="eager" />
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>스크롤하여 더 보기</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 기능 섹션 -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">CORE TECHNOLOGY</span>
+        <h2 class="section-title">혈당을 넘어,<br/><span class="gradient-text">퍼포먼스를 측정한다</span></h2>
+        <p class="section-desc">Antigravity는 단순한 혈당기가 아닙니다. 운동선수의 에너지 흐름을 실시간으로 분석하는 퍼포먼스 인텔리전스 플랫폼입니다.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card feature-card--large" id="feat-card-1">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">⚡</div>
+          </div>
+          <h3 class="feature-title">Neural Motion Control</h3>
+          <p class="feature-desc">AI 기반 모션 보상 알고리즘으로 운동 중 진동에 의한 오차를 최소화합니다. 격렬한 운동 중에도 정확한 데이터를 제공합니다.</p>
+          <div class="feature-tag">특허 기술</div>
+        </div>
+
+        <div class="feature-card" id="feat-card-2">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">📡</div>
+          </div>
+          <h3 class="feature-title">실시간 BLE 전송</h3>
+          <p class="feature-desc">1분마다 혈당 데이터를 스마트폰으로 전송. 운동 중에도 끊김 없는 모니터링.</p>
+        </div>
+
+        <div class="feature-card" id="feat-card-3">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🛡️</div>
+          </div>
+          <h3 class="feature-title">IPX8 방수</h3>
+          <p class="feature-desc">수영, 땀, 비 등 어떤 환경에서도 완벽하게 작동합니다.</p>
+        </div>
+
+        <div class="feature-card" id="feat-card-4">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🔋</div>
+          </div>
+          <h3 class="feature-title">14일 연속 착용</h3>
+          <p class="feature-desc">한 번 부착으로 14일 연속 사용. 배터리 걱정 없이 장기간 모니터링.</p>
+        </div>
+
+        <div class="feature-card" id="feat-card-5">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🎯</div>
+          </div>
+          <h3 class="feature-title">퍼포먼스 존 알림</h3>
+          <p class="feature-desc">혈당이 최적 퍼포먼스 구간을 벗어나면 즉시 진동 알림으로 알려줍니다.</p>
+        </div>
+
+        <div class="feature-card feature-card--highlight" id="feat-card-6">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">🧠</div>
+          </div>
+          <h3 class="feature-title">AI 퍼포먼스 코칭</h3>
+          <p class="feature-desc">개인 혈당 패턴을 학습해 최적의 컨디셔닝 타이밍과 영양 섭취 시점을 알려주는 개인화 AI 코치.</p>
+          <div class="feature-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 제품 상세 섹션 (컬러베리에이션) -->
+  <section class="product" id="product">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">PRODUCT DETAIL</span>
+        <h2 class="section-title">SUN Series<br/><span class="gradient-text">모든 각도의 완성</span></h2>
+        <p class="section-desc">카본 파이버 하우징과 네온 그린 LED가 만나는 미래지향적 디자인. 착용하는 순간 당신이 달라집니다.</p>
+      </div>
+
+      <div class="product-viewer">
+        <div class="product-images-row">
+          <div class="product-img-card" id="prod-img-1">
+            <div class="product-img-wrap">
+              <img src="basic1.png" alt="Antigravity SUN - 사이드 뷰" loading="lazy" />
+            </div>
+            <div class="product-img-label">사이드 뷰</div>
+          </div>
+          <div class="product-img-card active" id="prod-img-2">
+            <div class="product-img-wrap">
+              <img src="basic2.png" alt="Antigravity SUN - 프론트 뷰" loading="lazy" />
+            </div>
+            <div class="product-img-label">프론트 뷰</div>
+          </div>
+          <div class="product-img-card" id="prod-img-3">
+            <div class="product-img-wrap">
+              <img src="basic3.png" alt="Antigravity SUN - 탑 뷰" loading="lazy" />
+            </div>
+            <div class="product-img-label">탑 뷰</div>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-name-wrap">
+            <h3 class="product-model">ANTIGRAVITY SUN</h3>
+            <div class="product-badge-row">
+              <span class="product-badge">NEW</span>
+              <span class="product-badge product-badge--green">IN STOCK</span>
+            </div>
+          </div>
+
+          <div class="product-desc-block">
+            <p>탄소섬유 강화 폴리머 하우징으로 경량과 내구성을 동시에 달성했습니다. 네온 그린 LED 인디케이터는 혈당 상태를 직관적으로 시각화합니다.</p>
+          </div>
+
+          <div class="product-specs-mini">
+            <div class="spec-row">
+              <span class="spec-key">소재</span>
+              <span class="spec-val">카본 파이버 강화 폴리머</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">크기</span>
+              <span class="spec-val">38 × 26 × 7.8 mm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">무게</span>
+              <span class="spec-val">5.8g</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">연결</span>
+              <span class="spec-val">Bluetooth 5.2 LE</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">LED</span>
+              <span class="spec-val">네온 그린 / 5단계 밝기 조절</span>
+            </div>
+          </div>
+
+          <div class="product-price-row">
+            <div class="price-block">
+              <span class="price-label">출시가</span>
+              <span class="price-value">₩189,000</span>
+            </div>
+            <a href="#cta" class="btn-primary" id="product-buy-btn">지금 구매하기 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 스펙 비교 섹션 -->
+  <section class="specs" id="specs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">SPECIFICATIONS</span>
+        <h2 class="section-title">경쟁을 초월한<br/><span class="gradient-text">기술 사양</span></h2>
+      </div>
+
+      <div class="specs-table-wrap">
+        <table class="specs-table" id="specs-table">
+          <thead>
+            <tr>
+              <th>사양</th>
+              <th class="highlight-col">
+                <div class="th-product">
+                  <span class="th-badge">BEST</span>
+                  Antigravity SUN
+                </div>
+              </th>
+              <th>경쟁사 A</th>
+              <th>경쟁사 B</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>착용 기간</td>
+              <td class="highlight-col spec-best">14일</td>
+              <td>10일</td>
+              <td>14일</td>
+            </tr>
+            <tr>
+              <td>정확도 (MARD)</td>
+              <td class="highlight-col spec-best">±9%</td>
+              <td>±9.9%</td>
+              <td>±10.2%</td>
+            </tr>
+            <tr>
+              <td>방수 등급</td>
+              <td class="highlight-col spec-best">IPX8</td>
+              <td>IPX7</td>
+              <td>IPX7</td>
+            </tr>
+            <tr>
+              <td>운동 전용 알고리즘</td>
+              <td class="highlight-col spec-best">✓ (Neural Motion Control)</td>
+              <td>✗</td>
+              <td>✗</td>
+            </tr>
+            <tr>
+              <td>LED 인디케이터</td>
+              <td class="highlight-col spec-best">✓</td>
+              <td>✗</td>
+              <td>✗</td>
+            </tr>
+            <tr>
+              <td>AI 퍼포먼스 코칭</td>
+              <td class="highlight-col spec-best">✓</td>
+              <td>✗</td>
+              <td>✗</td>
+            </tr>
+            <tr>
+              <td>무게</td>
+              <td class="highlight-col spec-best">5.8g</td>
+              <td>8.1g</td>
+              <td>7.7g</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 광고 배너 이미지 -->
+      <div class="ad-banners">
+        <div class="ad-banner" id="ad-banner-1">
+          <img src="ad1.png" alt="Antigravity - Less Vibration More Energy" loading="lazy" />
+          <div class="ad-text-overlay">
+            <span class="ad-tag">특허 기술</span>
+            <h3>Less Vibration<br/>More Energy</h3>
+          </div>
+        </div>
+        <div class="ad-banner" id="ad-banner-2">
+          <img src="ad2.png" alt="Antigravity SUN 제품 상세" loading="lazy" />
+          <div class="ad-text-overlay">
+            <span class="ad-tag">퍼포먼스 에디션</span>
+            <h3>SUN Series<br/>Carbon Black</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 컨텍스트 씬 갤러리 -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <div class="container">
+        <span class="section-badge">IN ACTION</span>
+        <h2 class="section-title">모든 운동의 순간,<br/><span class="gradient-text">Antigravity와 함께</span></h2>
+        <p class="section-desc">극한의 레이스부터 최강도 훈련까지. 어떤 스포츠에서도 당신의 혈당을 완벽하게 관리합니다.</p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-item--large" id="gall-item-1">
+        <img src="use1.png" alt="사이클링 - 혈당 모니터링으로 퍼포먼스 극대화" loading="lazy" />
+        <div class="gallery-overlay">
+          <div class="gallery-sport-tag">🚴 사이클링</div>
+          <p class="gallery-caption">에어로 포지션에서도 실시간 혈당 확인</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="gall-item-2">
+        <img src="use2.png" alt="역도 - 최대 근력 운동 중 혈당 관리" loading="lazy" />
+        <div class="gallery-overlay">
+          <div class="gallery-sport-tag">🏋️ 역도</div>
+          <p class="gallery-caption">최대 근력 발현 시 최적 혈당 유지</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" id="gall-item-3">
+        <img src="use3.png" alt="달리기 - 마라톤 중 에너지 관리" loading="lazy" />
+        <div class="gallery-overlay">
+          <div class="gallery-sport-tag">🏃 러닝</div>
+          <p class="gallery-caption">장거리 레이스에서 에너지 고갈 방지</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-cta-bar">
+      <div class="container">
+        <div class="gallery-cta-content">
+          <p class="gallery-cta-text">당신의 종목은 무엇인가요? Antigravity가 함께합니다.</p>
+          <a href="#cta" class="btn-primary" id="gallery-cta-btn">나에게 맞는 플랜 찾기 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 구매 섹션 -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg-glow"></div>
+    <div class="container">
+      <div class="cta-content">
+        <span class="section-badge">GET STARTED</span>
+        <h2 class="cta-title">지금 당신의<br/><span class="gradient-text">퍼포먼스를 해방하세요</span></h2>
+        <p class="cta-desc">30일 무료 체험 후 결정하세요. 완전한 만족 보장.</p>
+
+        <div class="pricing-cards">
+          <div class="pricing-card" id="price-card-1">
+            <div class="pricing-tier">STARTER</div>
+            <div class="pricing-price">
+              <span class="pricing-currency">₩</span>
+              <span class="pricing-amount">189,000</span>
+            </div>
+            <div class="pricing-period">/ 1세트 (14일)</div>
+            <ul class="pricing-features">
+              <li>✓ Antigravity SUN 센서 × 1</li>
+              <li>✓ iOS / Android 앱 연동</li>
+              <li>✓ 기본 퍼포먼스 리포트</li>
+              <li>✓ 고객 지원</li>
+            </ul>
+            <a href="#" class="btn-ghost pricing-btn" id="price-btn-1">체험 시작하기</a>
+          </div>
+
+          <div class="pricing-card pricing-card--featured" id="price-card-2">
+            <div class="pricing-badge-top">가장 인기</div>
+            <div class="pricing-tier">PRO</div>
+            <div class="pricing-price">
+              <span class="pricing-currency">₩</span>
+              <span class="pricing-amount">89,000</span>
+            </div>
+            <div class="pricing-period">/ 월 구독 (무제한 센서)</div>
+            <ul class="pricing-features">
+              <li>✓ 매월 센서 2개 정기 배송</li>
+              <li>✓ AI 퍼포먼스 코칭</li>
+              <li>✓ 트레이너 데이터 공유</li>
+              <li>✓ 상세 영양 분석 리포트</li>
+              <li>✓ 우선 고객 지원</li>
+            </ul>
+            <a href="#" class="btn-primary pricing-btn" id="price-btn-2">PRO 구독하기</a>
+          </div>
+
+          <div class="pricing-card" id="price-card-3">
+            <div class="pricing-tier">TEAM</div>
+            <div class="pricing-price">
+              <span class="pricing-currency">₩</span>
+              <span class="pricing-amount">별도 문의</span>
+            </div>
+            <div class="pricing-period">/ 팀 단위</div>
+            <ul class="pricing-features">
+              <li>✓ 팀 대시보드</li>
+              <li>✓ 코치 전용 분석 도구</li>
+              <li>✓ API 연동</li>
+              <li>✓ 전담 매니저</li>
+            </ul>
+            <a href="#" class="btn-ghost pricing-btn" id="price-btn-3">팀 문의하기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">ANTIGRAVITY</span>
+          </a>
+          <p class="footer-tagline">Performance by Design</p>
+          <p class="footer-sub">SLIN SYSTEMS Co., Ltd.</p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4 class="footer-col-title">제품</h4>
+            <ul>
+              <li><a href="#">SUN Series</a></li>
+              <li><a href="#">액세서리</a></li>
+              <li><a href="#">앱 다운로드</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">지원</h4>
+            <ul>
+              <li><a href="#">사용 가이드</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">고객 센터</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">커뮤니티</h4>
+            <ul>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">YouTube</a></li>
+              <li><a href="#">Strava</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 SLIN SYSTEMS. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">개인정보처리방침</a>
+          <a href="#">이용약관</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
